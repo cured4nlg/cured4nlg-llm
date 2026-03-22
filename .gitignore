@@ -1,0 +1,11 @@
+
+## Mac OS
+.DS_Store/
+
+## Python
+__pycache__/
+.ipynb_checkpoints/
+
+## Sublime Text
+*.sublime-project
+*.sublime-workspace
