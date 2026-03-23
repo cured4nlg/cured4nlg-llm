@@ -1,6 +1,9 @@
 
 ## Data
 data/
+gen/inputs/
+gen/outputs/
+
 
 ## Mac OS
 .DS_Store/
