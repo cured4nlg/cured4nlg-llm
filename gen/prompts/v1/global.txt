@@ -1,0 +1,7 @@
+Using the global-level TSV data given below, generate an epidemiological update report to provide an overview of COVID-19 cases and deaths for the {{DAY_COUNT}}-day period starting on {{START_DATE}} and ending on {{END_DATE}}.
+The output should highlight key data and trends observed at global and regional levels in one or two paragraphs of text.
+
+TSV data starts here:
+{{GLOBAL_TSV_DATA}}
+
+{{NOTES}}

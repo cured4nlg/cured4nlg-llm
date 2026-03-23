@@ -28,3 +28,14 @@ mkdir -p data/v{1,2}
 mkdir -p gen/inputs/v{1,2}
 mkdir -p gen/outputs/v{1,2}
 mkdir -p gen/prompts/v{1,2}
+```
+
+## Preprocess for LLM generation
+
+```sh
+cd scripts/
+
+# global and regional data (v1)
+bash preprocess/v1-countries-concat.sh
+python preprocess/v1-global-regional.py
+```
