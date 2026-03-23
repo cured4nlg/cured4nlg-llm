@@ -21,3 +21,10 @@ Create a directory called `data/` and copy the table and text data for [CURED4NL
 ```sh
 mkdir -p data/v{1,2}
 ```
+
+## Create directories for inputs, outputs and prompts for LLM generation
+
+```sh
+mkdir -p gen/inputs/v{1,2}
+mkdir -p gen/outputs/v{1,2}
+mkdir -p gen/prompts/v{1,2}
