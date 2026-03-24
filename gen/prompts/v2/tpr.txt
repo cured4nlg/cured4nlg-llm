@@ -1,0 +1,6 @@
+Using the data given below, generate a one paragraph epidemiological report describing SARS-CoV-2 test positivity as reported from sentinel sites by WHO Regions during four-week reporting period ({{START_DATE}} to {{END_DATE}}).
+
+CSV data starts here:
+{{TPR_CSV_DATA}}
+
+{{NOTES}}

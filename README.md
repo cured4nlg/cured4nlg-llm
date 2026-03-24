@@ -44,4 +44,7 @@ python preprocess/v2-global-regional.py
 
 # hospitalisations and icu data (v2)
 python preprocess/v2-hos-icu.py
+
+# test positivity rate (tpr) data (v2)
+python preprocess/v2-tpr.py
 ```
