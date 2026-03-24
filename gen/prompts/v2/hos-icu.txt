@@ -1,0 +1,10 @@
+Generate a text report of 2-3 paragraphs to provide an overview of new hospitalizations and ICU admissions related to COVID-19 using the CSV data given across 2 tables below.
+The output should highlight key data and trends observed at global, regional and country-level during the 28-day period from {{START_DATE}} to {{END_DATE}}.
+
+CSV data for new hospitalizations across the 6 WHO regions:
+{{HOS_CSV_DATA}}
+
+CSV data for new ICU admissions across the 6 WHO regions:
+{{ICU_CSV_DATA}}
+
+{{NOTES}}

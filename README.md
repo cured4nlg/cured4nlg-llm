@@ -41,4 +41,7 @@ python preprocess/v1-global-regional.py
 
 # global and regional data (v2)
 python preprocess/v2-global-regional.py
+
+# hospitalisations and icu data (v2)
+python preprocess/v2-hos-icu.py
 ```
