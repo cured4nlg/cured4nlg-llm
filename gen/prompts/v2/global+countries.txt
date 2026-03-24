@@ -1,0 +1,12 @@
+Using the global-level CSV data given below, generate an epidemiological update report to provide an overview of COVID-19 cases and deaths for the {{DAY_COUNT}}-day period starting on {{START_DATE}} and ending on {{END_DATE}}.
+The output should highlight key data and trends observed at global and regional levels in one or two paragraphs of text.
+
+CSV data starts here:
+{{GLOBAL_CSV_DATA}}
+
+{{NOTES}}
+
+The output must also contain the details about the 5 most affected countries reporting the highest number of cases and deaths in the given {{DAY_COUNT}}-day period, using the following country-level CSV data.
+
+CSV data at county-level starts here:
+{{COUNTRY_CSV_DATA}}

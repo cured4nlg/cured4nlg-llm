@@ -38,4 +38,7 @@ cd scripts/
 # global and regional data (v1)
 bash preprocess/v1-countries-concat.sh
 python preprocess/v1-global-regional.py
+
+# global and regional data (v2)
+python preprocess/v2-global-regional.py
 ```
