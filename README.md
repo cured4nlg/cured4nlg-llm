@@ -50,4 +50,7 @@ python preprocess/v2-tpr.py
 
 # vaccination uptake data (v2)
 python preprocess/v2-vac.py
+
+# variants-of-concern (voc) data (v2)
+python preprocess/v2-voc.py
 ```

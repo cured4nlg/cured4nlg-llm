@@ -1,0 +1,7 @@
+Using the country-level CSV data given below, write a one paragraph report to provide an overview for Variants of Concern (VOCs) of COVID-19 observed during the 7-day period from {{START_DATE}} to {{END_DATE}}.
+For each variant, the output must list the number of countries where it has been observed so far.
+
+CSV data starts here:
+{{VOC_CSV_DATA}}
+
+{{NOTES}}
