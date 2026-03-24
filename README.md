@@ -53,4 +53,7 @@ python preprocess/v2-vac.py
 
 # variants-of-concern (voc) data (v2)
 python preprocess/v2-voc.py
+
+# variants of interest / variants under monitoring (voi/vum) data (v2)
+python preprocess/v2-voi-vum.py
 ```

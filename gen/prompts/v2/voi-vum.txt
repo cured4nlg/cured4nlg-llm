@@ -1,0 +1,7 @@
+Generate a text report in 1-2 parapraphs to provide an overview for Variants of Interest (VOI) and Variants under Monitoring (VUM) of COVID-19 using the CSV data given across 2 tables below.
+The output should highlight key data and trends observed at regional and country level for the various lineages of COVID-19 during the period starting in {{START_WEEK}} and ending in {{END_WEEK}}.
+
+CSV data for sequence counts and weekly prevalence (%) of VOIs/VUMs observed:
+{{VOI_VUM_CSV_COUNT}}
+
+{{NOTES}}
