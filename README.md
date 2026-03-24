@@ -47,4 +47,7 @@ python preprocess/v2-hos-icu.py
 
 # test positivity rate (tpr) data (v2)
 python preprocess/v2-tpr.py
+
+# vaccination uptake data (v2)
+python preprocess/v2-vac.py
 ```

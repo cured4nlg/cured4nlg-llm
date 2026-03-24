@@ -1,0 +1,10 @@
+Generate a one paragraph report to provide an overview of COVID-19 vaccine uptake in select target groups during {{QUARTERS}} using the CSV data given across 3 tables below.
+
+CSV data for vaccination uptake across various population groups in WHO Member States (MS):
+{{VAC_UPTAKE_DATA}}
+
+CSV data for vaccination uptake across various population groups in WHO Member States (MS) grouped by WHO Regions:
+{{VAC_REGION_GROUPS}}
+
+CSV data for vaccination uptake across various population groups in WHO Member States (MS) grouped by Income Groups:
+{{VAC_INCOME_GROUPS}}
