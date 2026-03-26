@@ -4,6 +4,8 @@ data/
 gen/inputs/
 gen/outputs/
 
+## Keys
+scripts/KEYS.py
 
 ## Mac OS
 .DS_Store/
