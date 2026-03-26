@@ -57,3 +57,12 @@ python preprocess/v2-voc.py
 # variants of interest / variants under monitoring (voi/vum) data (v2)
 python preprocess/v2-voi-vum.py
 ```
+
+## Generate outputs using LLM APIs
+
+```sh
+cd scripts/
+
+# ollama
+bash generate/ollama-run.sh $model
+```
