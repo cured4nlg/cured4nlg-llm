@@ -65,4 +65,7 @@ cd scripts/
 
 # ollama
 bash generate/ollama-run.sh $model
+
+# openrouter
+bash generate/openrouter-run.sh $model
 ```
