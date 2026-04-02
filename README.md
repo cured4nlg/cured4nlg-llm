@@ -68,4 +68,7 @@ bash generate/ollama-run.sh $model
 
 # openrouter
 bash generate/openrouter-run.sh $model
+
+# z.ai
+bash generate/zai-run.sh $model
 ```
