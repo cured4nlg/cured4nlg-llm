@@ -7,7 +7,6 @@ import requests
 sys.path.append('.')
 
 from PATHS import *
-from MODELS import *
 from KEYS import Z_AI_API_KEY
 
 model = sys.argv[1]

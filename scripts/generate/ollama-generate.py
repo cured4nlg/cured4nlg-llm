@@ -7,7 +7,6 @@ import requests
 sys.path.append('.')
 
 from PATHS import *
-from MODELS import *
 from KEYS import OLLAMA_API_KEY
 
 import ollama
@@ -27,7 +26,7 @@ report_dir = input_file.split('/')[-2]
 version = input_file.split('/')[-3]
 
 response = ollama.generate(model=model, system=system_prompt, prompt=content, 
-	think=thinking['ollama'][model], logprobs=True, top_logprobs=10)
+	think=True, logprobs=True, top_logprobs=10)
 
 result = response.model_dump_json()
 

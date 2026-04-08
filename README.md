@@ -72,3 +72,10 @@ bash generate/openrouter-run.sh $model
 # z.ai
 bash generate/zai-run.sh $model
 ```
+
+## Copy reference texts from `data` to `gen/outputs`
+
+```sh
+bash preprocess/v1-create-references.sh
+bash preprocess/v2-create-references.sh
+```
