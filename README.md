@@ -79,3 +79,7 @@ bash generate/zai-run.sh $model
 bash preprocess/v1-create-references.sh
 bash preprocess/v2-create-references.sh
 ```
+
+---
+
+All model inputs, prompts and outputs are available [here](https://www.dropbox.com/scl/fo/woyoenu9bqdja961orsvg/AINQyfBOm0UzTFEUaSe8H6w?rlkey=fuimgg30lt29qyy6w6nhsuw3l).
